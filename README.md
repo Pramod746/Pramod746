@@ -11,19 +11,14 @@ Welcome to my GitHub profile! I'm an Experienced Senior Software Development Eng
 
 ### 🛠️ Technologies & Tools
 
+### 🎨 Frontend
+![Frontend](https://skillicons.dev/icons?i=javascript,react,nextjs,angular,tailwind&perline=9&theme=dark)
 
-#### 📚 Frameworks & Libraries
-![My Skills](https://skillicons.dev/icons?i=react,nextjs,angular,nodejs,express,tailwind&perline=9&theme=dark)
+### ⚙️ Backend & DB
+![Backend](https://skillicons.dev/icons?i=python,nodejs,express,mongodb,postgres,mysql&perline=9&theme=dark)
 
-
-#### 🛢️ Databases
-![My Skills](https://skillicons.dev/icons?i=mongodb,postgres,mysql&perline=9&theme=dark)
-
-#### ☁️ Cloud & DevOps
-![My Skills](https://skillicons.dev/icons?i=aws,docker,linux&perline=9&theme=dark)
-
-#### 🛠️ Development Tools
-![My Skills](https://skillicons.dev/icons?i=git,github,gitlab&perline=9&theme=dark)
+### ☁️ DevOps & Tools
+![DevOps](https://skillicons.dev/icons?i=aws,docker,linux,git,github,gitlab&perline=9&theme=dark)
 
 
 ### 🌟 What I Do
