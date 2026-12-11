@@ -39,7 +39,7 @@ Welcome to my GitHub profile! I'm an Experienced Senior Software Development Eng
 
 Always happy to connect, collaborate, and exchange ideas!
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](www.linkedin.com/in/pramodjangra746)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://.linkedin.com/in/pramodjangra746)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:pramodjangra746@gmail.com)
 
 ---
