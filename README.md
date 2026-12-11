@@ -23,7 +23,7 @@ Welcome to my GitHub profile! I'm an Experienced Senior Software Development Eng
 ![My Skills](https://skillicons.dev/icons?i=aws,docker,linux&perline=9&theme=dark)
 
 #### 🛠️ Development Tools
-![My Skills](https://skillicons.dev/icons?i=git,github,gitlab,vite&perline=9&theme=dark)
+![My Skills](https://skillicons.dev/icons?i=git,github,gitlab&perline=9&theme=dark)
 
 
 ### 🌟 What I Do
